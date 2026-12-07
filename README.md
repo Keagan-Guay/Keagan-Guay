@@ -8,6 +8,12 @@ Currently looking for supply chain, business analyst and operations analyst inte
 
 ---
 
+## Experience
+
+**[Airbus internship (Aug to Dec 2026)](airbus-internship/README.md)**: mapped and automated the A320 warranty claim process, plus warranty reporting and tools. Summary only, no code.
+
+---
+
 ## Projects
 
 | Repo | What it is | Stack |
