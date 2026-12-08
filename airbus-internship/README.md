@@ -10,7 +10,7 @@ A summary of what I worked on during my internship. The code and data belong to 
 |---|---|
 | Claim steps automated or assisted (A320) | 5 of 6 |
 | Estimated time per batch of claims | about 3.7 h down to about 1 h (about 70%, roughly 32 h a year) |
-| Warranty claims processed | about SGD 45,000, on behalf of Singapore Airlines and Scoot |
+| Warranty claims processed | about USD 50,000, on behalf of Singapore Airlines and Scoot |
 | Scanned-document task, in testing | 30 to 40 min down to 3 to 5 min |
 
 ## A320 warranty claim process (Scoot)
